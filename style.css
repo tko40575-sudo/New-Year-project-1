@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Video background */
+#bgVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: glow 1.5s infinite alternate;
+}
+
+/* Glow animation for heading */
+@keyframes glow {
+    0% { text-shadow: 0 0 10px #fff; }
+    50% { text-shadow: 0 0 20px #ff0, 0 0 30px #f00; }
+    100% { text-shadow: 0 0 15px #fff, 0 0 25px #ff0; }
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff0;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ff0, #f00);
+}
+
+/* Countdown styles */
+.countdown-container h1 {
+    margin-bottom: 40px;
+}
+
+#countdown {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Music Controls */
+.music-controls {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.5);
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.music-controls button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #ff0;
+    font-weight: bold;
+}
+
+.music-controls button:hover {
+    background: #fff700;
+}
+
+.music-controls input[type=range] {
+    vertical-align: middle;
+}
+
+/* Mobile-friendly */
+@media (max-width: 600px) {
+    .overlay h1 {
+        font-size: 2rem;
+    }
+    #countdown {
+        font-size: 1.5rem;
+    }
+    .btn, .music-controls button, .music-controls input[type=range] {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}
+.signature {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 1rem;
+    text-shadow: 1px 1px 3px black;
+    z-index: 10;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Mobile-friendly */
+@media (max-width: 600px) {
+    .signature {
+        font-size: 0.8rem;
+    }
+}
